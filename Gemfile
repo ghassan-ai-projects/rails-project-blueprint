@@ -3,7 +3,7 @@ ruby ">= 3.4"
 
 # Rails core
 gem "rails", "~> 8.0"
-gem "puma", "~> 6.0"
+gem "puma", "~> 8.0"
 gem "pg", "~> 1.6"
 gem "redis", "~> 5.0"
 gem "bootsnap", require: false
