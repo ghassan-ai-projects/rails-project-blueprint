@@ -25,7 +25,7 @@ group :development do
   gem "rubocop-performance", "~> 1.24"
   gem "rubocop-capybara", "~> 2.21"
   gem "rubocop-factory_bot", "~> 2.27"
-  gem "erb_lint", "~> 0.6.0"
+  gem "erb_lint", "~> 0.9.0"
   gem "annotaterb", "~> 4.0"
 end
 
