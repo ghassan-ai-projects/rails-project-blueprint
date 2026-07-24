@@ -1,5 +1,7 @@
 # Rails Project Blueprint
 
+> **Author:** [Ghassan Alhamoud](https://ghassan-alhamoud.com)
+
 A comprehensive, production-ready template and reference standard for building new Ruby on Rails applications. This blueprint enforces strict quality gates, modern Ruby 3.4+ practices, and Rails 8.x conventions out of the box.
 
 ## What This Is
