@@ -30,7 +30,7 @@ group :development do
 end
 
 group :test do
-  gem "brakeman", "~> 6.0"
+  gem "brakeman", "~> 8.0"
   gem "bundler-audit", "~> 0.9.0"
   gem "database_cleaner-active_record", "~> 2.0"
   gem "webmock", "~> 3.0"
