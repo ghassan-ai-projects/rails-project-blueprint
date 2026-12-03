@@ -19,7 +19,7 @@ end
 
 group :development do
   gem "rubocop", "~> 1.73"
-  gem "rubocop-shopify", "~> 2.15"
+  gem "rubocop-shopify", "~> 3.0"
   gem "rubocop-rails", "~> 2.28"
   gem "rubocop-rspec", "~> 3.4"
   gem "rubocop-performance", "~> 1.24"
